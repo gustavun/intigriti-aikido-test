@@ -1,0 +1,1 @@
+# intigriti-aikido-test
