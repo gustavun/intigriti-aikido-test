@@ -1,0 +1,5 @@
+Django==1.8
+Flask==0.10
+requests==2.19.0
+PyYAML==3.11
+Jinja2==2.7
